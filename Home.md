@@ -7,3 +7,4 @@ Fork from https://github.com/staruml/Cpp
 * [IMPROVE] Type returning (cpp).
 * [NEW] Add prototypes of virtual pure functions in non-abstract class when inheriting from an abstract or an interface.
 * [NEW] Add headers' includes of the standard library and defined classes when used.
+* [NEW] Options: generate a documentation template for each function being compliant with Doxygen.
